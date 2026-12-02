@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+zig-out/
+.zig-cache/
+zig-cache/
+zig-port/
+.zigrate/
+.zig-egm/
+.fast/
+rust/
+native/
+dist/
+build/
